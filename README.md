@@ -157,3 +157,5 @@ This file showcases the complete design journey of MediLink, from the initial re
 This file documents the overall UX/UI design process and demonstrates how MediLink evolved from an initial healthcare concept into a complete interactive mobile application.
 
 👉 [**View Full UX/UI DESIGN FILE**](https://www.figma.com/design/rEPK3n3kl3XtrJ3Tet94lI/MEDILINK?m=auto&t=7xcPFEdoYzl8Dzx4-6)
+
+📄 [**Download the Case Study (PDF)**](MediLink-Case-Study.pdf)
